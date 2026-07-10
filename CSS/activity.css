@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+}
+
+button{
+    cursor: pointer;
+}
+div{
+    color: rgb(224, 32, 32);
+    height: 100px;
+    width: 500px;
+    border: 1px solid black;
+    /* margin-left: 12%; */
+    margin: auto;
+    
+}
